@@ -1,0 +1,46 @@
+{
+  "users": {
+    "1124529743": {
+      "trades": [
+        {
+          "coin": "BTC",
+          "entry_price": 45000.0,
+          "exit_price": 47000.0,
+          "amount": 0.1,
+          "type": "long",
+          "pnl": 200.0,
+          "pnl_percentage": 4.444444444444445,
+          "timestamp": "2025-09-27T17:45:16.581367",
+          "profit": true
+        },
+        {
+          "coin": "BTC",
+          "entry_price": 45000.0,
+          "exit_price": 47000.0,
+          "amount": 0.1,
+          "type": "long",
+          "pnl": 200.0,
+          "pnl_percentage": 4.444444444444445,
+          "timestamp": "2025-09-27T18:24:00.230870",
+          "profit": true
+        }
+      ],
+      "total_pnl": 400.0,
+      "win_rate": 100.0,
+      "username": ""
+    }
+  },
+  "groups": {
+    "None": {
+      "total_pnl": 200.0,
+      "members": {
+        "1124529743": {
+          "pnl": 200.0,
+          "trades": 1
+        }
+      },
+      "group_name": ""
+    }
+  },
+  "preferences": {}
+}
